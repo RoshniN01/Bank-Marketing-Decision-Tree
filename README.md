@@ -89,6 +89,3 @@ A Decision Tree Classifier was successfully developed to predict customer subscr
 ## Author
 
 **Roshni N**
-
-M.Sc. Data Science  
-Alliance University

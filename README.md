@@ -1,4 +1,4 @@
-# PRODIGY_DS_03 - Decision Tree Classifier on Bank Marketing Dataset
+# Decision Tree Classifier on Bank Marketing Dataset
 
 ## Objective
 Build a Decision Tree Classifier to predict whether a customer will subscribe to a term deposit based on demographic and behavioral data from the Bank Marketing dataset.
@@ -89,3 +89,5 @@ A Decision Tree Classifier was successfully developed to predict customer subscr
 ## Author
 
 **Roshni N**
+
+Data Science Internship @ Prodigy InfoTech
